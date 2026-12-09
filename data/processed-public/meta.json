@@ -1,0 +1,38 @@
+{
+  "project": "saint-clements",
+  "model": "Ecclesius",
+  "created_utc": "2026-12-09T02:41:39Z",
+  "format": "text",
+  "seed": 1337,
+  "val_fraction": 0.05,
+  "min_chars": 8,
+  "duplicates_removed": true,
+  "sources": [
+    {
+      "path": "data/raw/public/all.txt",
+      "records_read": 11368,
+      "records_kept": 11368,
+      "bad_lines": 0
+    }
+  ],
+  "counts": {
+    "examples_kept": 11368,
+    "train": 10800,
+    "val": 568,
+    "read": 11368,
+    "bad_lines": 0,
+    "dropped_empty_or_short": 0,
+    "dropped_invalid": 0,
+    "dropped_duplicate": 0
+  },
+  "characters": {
+    "total": 4063559,
+    "train": 3874251,
+    "val": 189308
+  },
+  "outputs": {
+    "train": "data/procall/train.jsonl",
+    "val": "data/procall/val.jsonl"
+  },
+  "notes": "JSONL, one example per line. Chat examples keep the 'messages' list; text examples keep a single 'text' string."
+}
